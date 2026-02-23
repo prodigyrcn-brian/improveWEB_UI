@@ -1,0 +1,7 @@
+{
+  "name": "Just Golf - 몽 UI/UX",
+  "description": "A comprehensive golf companion app featuring score tracking, handicap management, and an AI-powered personal golf coach.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
